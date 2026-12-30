@@ -137,7 +137,6 @@ are supported in the model
 @scenario.new
   area_code: "ro"
   end_year: 2044
-  use_fce: true
   merit_order: true
 ````
 
