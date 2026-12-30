@@ -10,7 +10,6 @@ WebMock.stub_request(:post, Turk::Connection.base_uri + ".json?scenario[source]=
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {},
                   "source" => "Mechanical Turk"
                 }.to_json
@@ -24,7 +23,6 @@ WebMock.stub_request(:post, Turk::Connection.base_uri + ".json?scenario[area_cod
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {},
                   "source" => "Mechanical Turk"
                 }.to_json
@@ -38,7 +36,6 @@ WebMock.stub_request(:post, Turk::Connection.base_uri + ".json?scenario[area_cod
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {},
                   "source" => "Mechanical Turk"
                 }.to_json
@@ -62,7 +59,6 @@ WebMock.stub_request(:put, Turk::Connection.base_uri + "/1.json?reset=true&gquer
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {}
                   },
                 "errors" => []
@@ -83,7 +79,6 @@ WebMock.stub_request(:put, Turk::Connection.base_uri + "/1.json?reset=true&gquer
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {}
                   },
                 "errors" => []
@@ -105,7 +100,6 @@ WebMock.stub_request(:put, Turk::Connection.base_uri + "/1.json?reset=true&scena
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {}
                   },
                 "errors" => []
@@ -126,7 +120,6 @@ WebMock.stub_request(:put, Turk::Connection.base_uri + "/1.json?gqueries%5B0%5D=
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {}
                   },
                 "errors" => []
@@ -148,7 +141,6 @@ WebMock.stub_request(:put, Turk::Connection.base_uri + "/1.json?gqueries[]=unkno
                   "end_year" => 2040,
                   "id" => 1,
                   "region" => nil,
-                  "use_fce" => false,
                   "user_values" => {}
                   },
                 "errors" => []
